@@ -38,7 +38,7 @@
 </div>
 
 <h3 align="center">▶️ New Videos</h3>
-<!-- YOUTUBE:START --><table><tr><td width='140px' align='center'><a href='https://www.youtube.com/watch?v=7lLG8N-eHuw'><img src='https://i.ytimg.com/vi/7lLG8N-eHuw/mqdefault.jpg' height='80px' width='140px'></a></td><td><a href='https://www.youtube.com/watch?v=7lLG8N-eHuw'>Freebuff ‼️ Alternatif Claude Code Gratis yang Wajib Kamu Coba ‼️</a><br/>Fri Nov 06 2026 4:37 AM</td></tr></table><table><tr><td width='140px' align='center'><a href='https://www.youtube.com/watch?v=KGErwsPEuy4'><img src='https://i.ytimg.com/vi/KGErwsPEuy4/mqdefault.jpg' height='80px' width='140px'></a></td><td><a href='https://www.youtube.com/watch?v=KGErwsPEuy4'>Perang Chip AI Dimulai: OpenAI Jalapeño vs Nvidia</a><br/>Tue Oct 06 2026 7:59 AM</td></tr></table><!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><table><tr><td width='140px' align='center'><a href='https://www.youtube.com/watch?v=LA9rMemQBwk'><img src='https://i.ytimg.com/vi/LA9rMemQBwk/mqdefault.jpg' height='80px' width='140px'></a></td><td><a href='https://www.youtube.com/watch?v=LA9rMemQBwk'>SDLC Explained! Bagaimana Software Dibuat? Waterfall vs Agile vs Spiral</a><br/>Thu Dec 03 2026 11:46 AM</td></tr></table><table><tr><td width='140px' align='center'><a href='https://www.youtube.com/watch?v=7lLG8N-eHuw'><img src='https://i.ytimg.com/vi/7lLG8N-eHuw/mqdefault.jpg' height='80px' width='140px'></a></td><td><a href='https://www.youtube.com/watch?v=7lLG8N-eHuw'>Freebuff ‼️ Alternatif Claude Code Gratis yang Wajib Kamu Coba ‼️</a><br/>Fri Nov 06 2026 4:37 AM</td></tr></table><!-- YOUTUBE:END -->
 
 <br/>
 
